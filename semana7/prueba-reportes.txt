@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-3W53Fp8sAAjKdF+0P2+2Im+Cw8c"
+Date: Sat, 11 Jul 2026 00:20:28 GMT
+Connection: close
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
